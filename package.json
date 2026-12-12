@@ -1,15 +1,21 @@
 {
-  "name": "Math-Quiz",
-  "version": "1.0.0",
-  "description": "",
+  "name": "math-quiz",
+  "version": "1.1.0",
+  "description": "Interactive command-line math quiz built with Node.js built-in modules.",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "engines": {
+    "node": ">=18.0.0"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "readline-sync": "^1.4.10"
-  }
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "cli",
+    "math",
+    "quiz",
+    "nodejs"
+  ],
+  "author": "Aayush Gupta",
+  "license": "ISC"
 }
